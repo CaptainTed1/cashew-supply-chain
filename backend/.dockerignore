@@ -1,0 +1,10 @@
+target/
+.git/
+.env
+.idea/
+.vscode/
+.cursor/
+.claude/
+*.md
+data/
+.mcp.json

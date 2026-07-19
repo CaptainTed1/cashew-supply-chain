@@ -1,0 +1,6 @@
+.cursor
+.vscode
+data/
+target/
+.env
+CLAUDE.md
